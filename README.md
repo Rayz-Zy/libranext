@@ -1,36 +1,11 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Questions :
 
-## Getting Started
+1) Il sert a créer des endpoint d'API REST coté serveur pour traiter des requetes HTTP et de renvoyer du JSON
 
-First, run the development server:
+2) Next.js n'a pas d'origine de domaine implicite, on utilise un URL absolu pour eviter d'autres redirections
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+3) loading.js affiche le spinner, c'est error.js qui doit être obligatoirement un composant client car il gère les interactions utilisateur et des erreurs React
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4) Car il gère l'état et les interactions des filtres, les autres peuvent être exécuter coté serveur ce qui donne une meilleur fluidité lors de la navigation
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+5) Il faudrait creer une API externe ou une base de donnée et de modifier les appels pour pointer vers celle-ci
